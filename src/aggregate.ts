@@ -15,7 +15,7 @@ export interface Row {
 /** Sum the `value` of the first `count` rows. */
 export function summarise(rows: Row[], count: number): number {
   // DEFECT-1 (boundary): excludes the row at index `count - 1`.
-  const slice = rows.slice(0, count - 1);
+  const slice = rows.slice(0, count);
   return slice.reduce((acc, row) => acc + row.value, 0);
 }
 
