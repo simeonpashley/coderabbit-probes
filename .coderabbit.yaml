@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+reviews:
+  profile: chill
+  path_instructions:
+    - path: src/**
+      instructions: |
+        Flag swallowed async errors (missing await/catch) and inclusive-end
+        loops explicitly, quoting the offending line.
